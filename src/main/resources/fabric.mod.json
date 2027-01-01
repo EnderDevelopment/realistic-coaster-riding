@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "coastermod",
+  "version": "1.0.0",
+  "name": "Coaster Mod",
+  "description": "Realistic roller coaster riding with a player-controlled camera and stable seated passengers.",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.example.coastermod.CoasterMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
